@@ -15,5 +15,5 @@ jobs:
       - run: mvn -B clean package
       - uses: actions/upload-artifact@v4
         with:
-          name: HeartLifesteal-jar
+          name: HeartLifesteal-1.2.0-jar
           path: target/HeartLifesteal-*.jar
