@@ -197,10 +197,14 @@ public final class SoulAnchorMenu implements InventoryHolder {
     }
 
     private void closeNextTick(Player player) {
-        Bukkit.getScheduler().runTask(plugin, player::closeInventory);
+        Bukkit.getScheduler().runTask(plugin, () -> {
+            player.closeInventory();
+        });
     }
 
     private void reopenNextTick(Player player) {
-        Bukkit.getScheduler().runTask(plugin, () -> player.openInventory(build()));
+        Bukkit.getScheduler().runTask(plugin, () -> {
+            player.openInventory(build());
+        });
     }
 }
