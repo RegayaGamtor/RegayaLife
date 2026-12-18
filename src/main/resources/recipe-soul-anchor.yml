@@ -1,0 +1,29 @@
+# ======================================================================
+#  Resep crafting Soul Anchor (3x3)
+#  Jalankan /heart reload setelah mengubah file ini.
+#  Susunan awal mengikuti gambar resep:
+#      Echo Shard | Potion        | Echo Shard
+#      Disc Pigstep | BLOOD       | Disc Otherside
+#      Echo Shard | Beacon        | Echo Shard
+# ======================================================================
+
+enabled: true          # false = resep dinonaktifkan
+auto-discover: true    # true = resep otomatis muncul di recipe book pemain
+result-amount: 1
+
+# Spasi = kotak kosong. Setiap huruf didefinisikan di 'ingredients'.
+shape:
+  - "EPE"
+  - "DBR"
+  - "ECE"
+
+# Nama Material Bukkit. Nilai khusus BLOOD = item Blood asli plugin ini (center).
+# POTION = potion jenis apa pun. Ganti MUSIC_DISC_OTHERSIDE bila disc kanan di gambar berbeda
+# (mis. MUSIC_DISC_RELIC, MUSIC_DISC_5, MUSIC_DISC_PRECIPICE).
+ingredients:
+  E: ECHO_SHARD
+  P: POTION
+  D: MUSIC_DISC_PIGSTEP
+  B: BLOOD
+  R: MUSIC_DISC_OTHERSIDE
+  C: BEACON
